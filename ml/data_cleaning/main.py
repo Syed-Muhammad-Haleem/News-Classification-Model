@@ -10,7 +10,7 @@ import summery
 
 
 
-df=pd.read_json("data/raw_data/Dawn.json")
+df=pd.read_json("ml/data/raw_data/Dawn.json")
 # Analyzer.analyze_data(df)
 # df=dataTypes_manager.manage_dataTypes(df)
 # df=nullValues_manager.manage_null_values(df)
@@ -19,5 +19,5 @@ df=pd.read_json("data/raw_data/Dawn.json")
 # Analyzer.analyze_data(df)
 # df=saving_manager.save_dataframe(df,"Engadget")
 
-# data=summery.get_summary()
-# graph.plot_graph(data)
+data=summery.get_summary()
+graph.plot_graph(data)
